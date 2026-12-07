@@ -40,11 +40,9 @@ public class HistoryForm {
 			@Override
 			public void customize(@NotNull JList<? extends ReplaceCompositeModel> jList, ReplaceCompositeModel replaceCompositeModel, int i, boolean b, boolean b1) {
 				Date date = replaceCompositeModel.date;
-				if (date != null) {
-					setText(new SimpleDateFormat("yyyy-MM-dd hh:mm").format(date));
-				} else {
-					setText("---");
-				}
+				String text = date != null ? new SimpleDateFormat("yyyy-MM-dd hh:mm").format(date) : "---";
+				String name = replaceCompositeModel.getName();
+				setText(name != null ? text + "  " + name : text);
 
 			}
 		});
