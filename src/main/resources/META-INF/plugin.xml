@@ -825,6 +825,20 @@
                     icon="/actions/menu-saveall.svg"
             />
 
+            <action id="StringManipulation.ToolWindow.Replace.SaveAsAction"
+                    class="osmedile.intellij.stringmanip.replace.gui.actions.SaveAsAction"
+                    text="Save As..."
+                    description="Save the replace set under a name"
+                    icon="AllIcons.Nodes.Favorite"
+            />
+
+            <action id="StringManipulation.ToolWindow.Replace.NamedSetsAction"
+                    class="osmedile.intellij.stringmanip.replace.gui.actions.NamedSetsAction"
+                    text="Saved Sets..."
+                    description="Load, rename or delete saved replace sets"
+                    icon="AllIcons.Actions.MenuOpen"
+            />
+
             <action id="StringManipulation.ToolWindow.Replace.LoadIntelliJReplaceModelAction"
                     class="osmedile.intellij.stringmanip.replace.gui.actions.LoadIntelliJReplaceModelAction"
                     text="Load IDE's Model"

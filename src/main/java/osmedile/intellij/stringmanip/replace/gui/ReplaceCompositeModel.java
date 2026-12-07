@@ -12,6 +12,8 @@ import java.util.*;
 public class ReplaceCompositeModel {
 	List<ReplaceItemModel> items = new ArrayList<ReplaceItemModel>();
 	Date date;
+	/** Name the set was saved under; null for unnamed sets. */
+	String name;
 
 	public ReplaceCompositeModel() {
 	}
@@ -46,6 +48,14 @@ public class ReplaceCompositeModel {
 
 	public void setDate(Date date) {
 		this.date = date;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
 	}
 
 	public ReplaceCompositeModel(ReplaceItemModel selectedItem) {
@@ -127,7 +137,8 @@ public class ReplaceCompositeModel {
 	@Override
 	public String toString() {
 		return "ReplaceCompositeModel{" +
-				"items=" + items +
+				"name=" + name +
+				", items=" + items +
 				", date=" + date +
 				'}';
 	}
